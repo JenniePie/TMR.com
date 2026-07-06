@@ -1,0 +1,9 @@
+{
+  "$comment": "Versioned config for scripts/scan-phrases.mjs. Edit this list to update disallowed phrases without changing the script. Matching is case-insensitive and word-bounded.",
+  "phrases": [
+    "Ritual Technology",
+    "Ritual Tech",
+    "smudging",
+    "smudge"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "$schema": "./.phrase-scan-allow.schema.json",
+  "_comment": "Allowlist for scripts/scan-phrases.mjs. Each entry suppresses one specific match so CI does not block on it. Required: phrase + file. Optional: line (omit to allow anywhere in the file), reason (recommended). Global allow (any file): set file to '*'.",
+  "allow": []
+}
